@@ -1,13 +1,14 @@
 baseURL = 'https://benterova.com/'
 languageCode = 'en-us'
-title = 'Benjamin Terova'
+title = 'Benjamin Terova · Lead software engineer'
 
 # Single-page splash — no theme, no sections, no taxonomies.
 disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap', '404']
 
 [params]
 name = 'Benjamin Terova'
-tagline = 'IT & technical leader'
+tagline = 'Lead software engineer · AI-driven development'
+description = "Benjamin Terova is a lead software engineer who works with AI agents and leads the Rust rewrite of the Cultural Intelligence Center’s platform."
 email = 'ben@benterova.com'
 phone = '(517) 877-2192'
 phoneHref = '+15178772192'

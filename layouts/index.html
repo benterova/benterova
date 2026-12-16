@@ -3,8 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ .Site.Params.name }} — {{ .Site.Params.tagline }}</title>
-  <meta name="description" content="{{ .Site.Params.name }}, {{ .Site.Params.tagline }}.">
+  <title>{{ .Site.Title }}</title>
+  <meta name="description" content="{{ .Site.Params.description }}">
+  <meta property="og:title" content="{{ .Site.Title }}">
+  <meta property="og:description" content="{{ .Site.Params.description }}">
   <link rel="preconnect" href="https://benterova.com">
   {{ $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
@@ -18,9 +20,11 @@
     <p class="tagline">{{ .Site.Params.tagline }}</p>
 
     <p class="bio">
-      I run the full technical function wherever I work — software, IT operations,
-      infrastructure, and security. I've owned production platforms end to end and
-      run my own dev/IT firm for over a decade. Currently open to IT leadership roles.
+      I build software with AI agents, and I build software that uses AI.
+      I own the Cultural Intelligence Center’s platform end to end and lead its
+      rewrite as one Rust system, built by coding agents and checked
+      page by page against the current app.
+      Since 2015 I’ve also run Engular, my own development and IT firm.
     </p>
 
     <ul class="contact">
